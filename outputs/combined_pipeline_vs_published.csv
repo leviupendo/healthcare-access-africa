@@ -1,0 +1,10 @@
+iso3,n_facilities,radius_km,country_area_km2,area_covered_km2,sample_pipeline_pct_area_covered,published_metric_name,published_pct_pop_metric,source,year,notes,published_figure_available
+KEN,60,5.0,590801.3,4692.2,0.8,pct_pop_within_1hr_facility,89.6,"NHIF-contracted facility spatial access study, Kenya",2024.0,Public + private + NHIF-contracted facilities,True
+UGA,45,5.0,245762.4,3420.0,1.4,pct_pop_within_1hr_hc2_bicycle,90.57,"Country-wide health facility access study, Uganda",2021.0,Health Centre II tier; bicycle scenario,True
+TZA,55,5.0,932738.1,4307.8,0.5,,,,,,False
+ETH,55,5.0,1132470.7,4312.6,0.4,pct_pop_within_2hr_facility,82.0,"Two-step floating catchment area analysis, Ethiopia",2023.0,Public health facilities; ~18% lack access,True
+RWA,25,5.0,23365.2,1825.2,7.8,,,,,,False
+ZAF,60,5.0,1216330.5,4697.2,0.4,pct_pop_within_2hr_hospital,98.0,"Geospatial study of district hospital access, South Africa",2020.0,Any government hospital,True
+EGY,40,5.0,997263.6,3136.5,0.3,pct_pop_within_2hr_hospital,,Data gap,,No country-specific study located in this pass,False
+MAR,40,5.0,591812.9,3056.2,0.5,,,,,,False
+TUN,25,5.0,156280.2,1938.3,1.2,pct_pop_within_2hr_hospital,,Data gap,,No country-specific study located in this pass,False

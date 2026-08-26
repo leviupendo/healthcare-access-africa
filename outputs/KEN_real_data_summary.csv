@@ -1,0 +1,2 @@
+iso3,n_facilities,radius_km,country_area_km2,area_covered_km2,pct_area_within_radius,data_type
+KEN,8,5.0,590801.3,474.4,0.08,"REAL — individually verified, see data/real_facilities/KEN_real_facilities.csv"

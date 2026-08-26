@@ -1,0 +1,9 @@
+facility_id,name,county,sub_county,facility_type,latitude,longitude,keph_level,source_url
+KMHFR-13023,Kenyatta National Hospital,Nairobi,Kibra,Comprehensive Teaching & Tertiary Referral Hospital,-1.30088,36.80734,Level 6,https://kmhfl.health.go.ke/public/facilities/729ab80d-543e-403c-8506-147f4dab0d25
+KMHFR-14950,Kitengela Sub-County Hospital,Kajiado,Kajiado East,Primary care hospitals,-1.47036,36.95439,Level 4,https://kmhfl.health.go.ke/public/facilities/c0a5eca6-7c59-4ef8-8035-d33e2ca19ff5
+KMHFR-22989,Mombasa Huduma Center Vct Site,Mombasa,Mvita,VCT,-4.06088479,39.67229,Level 2,https://kmhfl.health.go.ke/public/facilities/956060b4-f42e-45a3-98e7-e749f95512da
+KMHFR-14438,Elgon View Hospital,Uasin Gishu,Kesses,Primary care hospitals,0.47757,35.26492,Level 4,https://kmhfl.health.go.ke/public/facilities/d5a5e8c3-819c-4714-9b06-afbf4f467f51
+KMHFR-27411,Primecare Medical Centre (Kisumu),Kisumu,Kisumu Central,Medical Clinic,-0.08748,34.781383,Level 2,https://kmhfl.health.go.ke/public/facilities/597b759a-f0b1-4b3e-9fa7-f91a17553bec
+KMHFR-26383,Health Source Medical Center,Mombasa,Likoni,Medical Clinic,-4.085058,39.662275,Level 2,https://kmhfl.health.go.ke/public/facilities/24d703d5-c73a-4431-91c9-5472f3a2a9a4
+KMHFR-29468,Equity Afia Medical Centre-Upperhill,Nairobi,Kibra,Medical Center,-1.298383,36.811435,Level 3,https://kmhfl.health.go.ke/public/facilities/197d8a1c-764d-42e9-97d9-6ec302902aab
+KMHFR-24380,Gateway Diagnosis And Health Care Limited,Turkana,Turkana West,Medical Center,3.708402,34.863697,Level 3,https://kmhfl.health.go.ke/public/facilities/29850538-1343-4bba-9e9f-1e1f1727452c

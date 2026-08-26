@@ -1,0 +1,15 @@
+country,iso3,region,metric,value,unit,source,year,notes
+South Africa,ZAF,Southern Africa,pct_pop_within_2hr_hospital,98,percent,"Geospatial study of district hospital access, South Africa",2020,Any government hospital
+South Africa,ZAF,Southern Africa,pct_pop_within_2hr_surgical_hospital,86,percent,"Geospatial study of district hospital access, South Africa",2020,District hospitals with surgical capacity only
+Kenya,KEN,East Africa,pct_pop_within_2hr_hospital,91,percent,"Ouma et al., pan-African public hospital access study",2018,48-country sub-Saharan Africa study
+Kenya,KEN,East Africa,pct_pop_within_1hr_facility,89.6,percent,"NHIF-contracted facility spatial access study, Kenya",2024,Public + private + NHIF-contracted facilities
+Ethiopia,ETH,East Africa,pct_pop_within_2hr_facility,82,percent,"Two-step floating catchment area analysis, Ethiopia",2023,Public health facilities; ~18% lack access
+Uganda,UGA,East Africa,pct_pop_within_1hr_hc2,71.73,percent,"Country-wide health facility access study, Uganda",2021,Health Centre II tier; walking scenario
+Uganda,UGA,East Africa,pct_pop_within_1hr_hc2_bicycle,90.57,percent,"Country-wide health facility access study, Uganda",2021,Health Centre II tier; bicycle scenario
+Sub-Saharan Africa (48 countries),SSA,Regional average,pct_pop_within_2hr_public_hospital,71,percent,"Pan-African geocoded public hospital inventory and access study",2018,Weighted average across 48 countries/territories
+South Sudan,SSD,East Africa (comparator),pct_pop_within_1hr_facility,25.7,percent,"Spatial accessibility to basic public health services, South Sudan",2017,Included as a regional low-end reference point
+Tanzania,TZA,East Africa,hospital_beds_per_1000,0.84,per_1000_pop,"WHO/World Bank hospital bed density compilation",2022,Facility-level spatial access % not independently verified in this pass
+Rwanda,RWA,East Africa,hospital_beds_per_1000,0.75,per_1000_pop,"WHO/World Bank hospital bed density compilation",2023,Facility-level spatial access % not independently verified in this pass
+Morocco,MAR,North Africa,hospital_beds_per_1000,0.73,per_1000_pop,"WHO/World Bank hospital bed density compilation",2023,Facility-level spatial access % not independently verified in this pass
+Egypt,EGY,North Africa,pct_pop_within_2hr_hospital,,percent,"Data gap",,No country-specific study located in this pass
+Tunisia,TUN,North Africa,pct_pop_within_2hr_hospital,,percent,"Data gap",,No country-specific study located in this pass
